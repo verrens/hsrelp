@@ -31,10 +31,10 @@ library
                     network >= 3.1.4 && < 3.3,
                     network-bsd >= 2.8.1 && < 2.9,
                     network-simple-tls >= 0.4.2 && < 0.5,
-                    tls >= 2.1.5 && < 2.2,
-                    crypton >= 1.0.1 && < 1.1,
-                    crypton-x509 >= 1.7.7 && < 1.8,
-                    crypton-x509-store >= 1.6.9 && < 1.7
+                    tls >= 2.1.5 && < 2.8,
+                    crypton >= 1.0.1 && < 2.4,
+                    crypton-x509 >= 1.7.7 && < 1.12,
+                    crypton-x509-store >= 1.6.9 && < 1.11
   hs-source-dirs:   src
   default-language: Haskell2010
   exposed-modules:  Network.RELP.Server
